@@ -272,14 +272,7 @@ Smoke-test 状态：
 | Jericho server 和 tools | 外部提供 ROM 后，available actions、score、max score、`look`、end-game 已通过。 |
 | 单步 RL smoke | Qwen3-8B 在一张 H200 上配合 actor/reference CPU offload 跑通。 |
 
-## 开源清理说明
-
-本版本已经移除原始工作目录中的敏感或机器相关内容：
-
-- API key、服务账号 JSON、内部 IP、私有 endpoint
-- 实验日志、模型输出、checkpoint、workspace、真实 private label、大型 RL 数据集、内部集群启动快照
-- ML benchmark 的 `data_sources`
-- Jericho game ROM 文件
+## 开源说明
 
 `examples/` 中的数据是合成 toy data，只用于验证流程。
 

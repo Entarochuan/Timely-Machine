@@ -283,13 +283,6 @@ Smoke-test status:
 
 ## Release Notes
 
-This open-source release intentionally omits private or machine-specific artifacts:
-
-- API keys, service-account files, internal IPs, and private endpoints
-- experiment logs, model outputs, checkpoints, generated workspaces, private labels, large RL datasets, and internal cluster launch snapshots
-- ML benchmark `data_sources`
-- Jericho game ROM files
-
 The examples in this repository are synthetic and intended for smoke tests only.
 
 Agentic ML executes model-generated Python code as a subprocess in an isolated working directory. This is not a security sandbox. For untrusted code, run inside a container or VM with restricted filesystem and network access.
